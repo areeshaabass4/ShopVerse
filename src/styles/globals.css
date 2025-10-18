@@ -1,0 +1,39 @@
+/* src/styles/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base */
+:root{
+  --shop-yellow: #FFD500;
+  --shop-red: #D62828;
+  --text-dark: #2B2B2B;
+  --muted: #666666;
+}
+
+body {
+  @apply bg-[#fff9e6] text-[#2B2B2B] antialiased;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Buttons */
+.btn-primary{
+  @apply inline-flex items-center justify-center bg-[#D62828] text-white px-5 py-2 rounded-lg font-semibold shadow-md transition hover:bg-[#b81f1f];
+}
+.btn-secondary{
+  @apply inline-flex items-center justify-center bg-[#FFD500] text-[#D62828] px-5 py-2 rounded-lg font-semibold shadow-md border border-[#D62828] transition hover:bg-[#ffdf33];
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--shop-yellow);
+  color: var(--shop-red);
+}
+
+/* Card utility */
+.card {
+  @apply bg-white rounded-2xl shadow-md border border-[#fff2a1];
+}
+
+/* Small helpers */
+.text-accent { color: var(--shop-red); }
